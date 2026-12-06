@@ -280,7 +280,7 @@
                         data-component="activecode"
                         id="kerstboom"
                         data-lang="python"
-                        data-timelimit="25000"
+                        data-timelimit="30000"
                         data-audio=""
                         data-caption=""
                         data-enabledownload="true"
@@ -342,7 +342,7 @@ tree(15, 50)
                         xml.open("GET", ss.selectedOptions[0].value, true);
                         xml.onload = function () {
                             if (this.status == 200) {
-                                edList["challenge-sneeuwvlok"].editor.setValue(
+                                edList["kerstboom"].editor.setValue(
                                     this.responseText,
                                 );
                                 dsc.innerHTML =
